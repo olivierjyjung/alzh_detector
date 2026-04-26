@@ -1,0 +1,49 @@
+{
+    "topic_to_cluster": {
+      "boy_on_stool": "C1_boy_cabinet_cookies",
+      "reaching_up": "C1_boy_cabinet_cookies",
+      "cookie_jar": "C1_boy_cabinet_cookies",
+      "taking_cookie": "C1_boy_cabinet_cookies",
+      "open_cabinet": "C1_boy_cabinet_cookies",
+      "stool_balance": "C1_boy_cabinet_cookies",
+      "cabinet_shelf": "C1_boy_cabinet_cookies",
+  
+      "girl_reaching": "C2_girl_helping",
+      "asking_for_cookie": "C2_girl_helping",
+      "standing_left": "C2_girl_helping",
+      "watching_boy": "C2_girl_helping",
+  
+      "mother_drying": "C3_mother_dishes_sink",
+      "holding_plate": "C3_mother_dishes_sink",
+      "dish_towel": "C3_mother_dishes_sink",
+      "ignoring_children": "C3_mother_dishes_sink",
+      "kitchen_apron": "C3_mother_dishes_sink",
+  
+      "overflowing_sink": "C4_water_overflow_spill",
+      "running_faucet": "C4_water_overflow_spill",
+      "water_spilling": "C4_water_overflow_spill",
+      "puddle_on_floor": "C4_water_overflow_spill",
+      "water_splash": "C4_water_overflow_spill",
+  
+      "countertop_items": "C5_counter_dishes",
+      "plate_on_counter": "C5_counter_dishes",
+      "cup_and_saucer": "C5_counter_dishes",
+      "stacked_dishes": "C5_counter_dishes",
+  
+      "window_view": "C6_window_curtains_outside",
+      "curtains": "C6_window_curtains_outside",
+      "outside_scene": "C6_window_curtains_outside",
+  
+      "kitchen_setting": "C7_room_layout_furniture",
+      "cabinets_drawers": "C7_room_layout_furniture",
+      "sink_area": "C7_room_layout_furniture",
+      "floor_space": "C7_room_layout_furniture",
+  
+      "meta_filler": "C8_meta_discourse",
+      "uncertainty": "C8_meta_discourse",
+      "self_correction": "C8_meta_discourse",
+      "retrieval_difficulty": "C8_meta_discourse",
+      "off_topic": "C8_meta_discourse",
+      "task_management": "C8_meta_discourse"
+    }
+  }
